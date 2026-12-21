@@ -109,14 +109,14 @@ p {
 
 
 .hero img {
-    width: 380px;
-    height: 450px;
-    object-fit: cover;
+    width: 420px;
+    height: 520px;
+    object-fit: contain;
+    object-position: center;
     border: 5px solid #c084fc;
     border-radius: 40px;
     box-shadow: 0 0 25px #c084fc;
 }
-
 
 .btn {
     display: inline-block;
