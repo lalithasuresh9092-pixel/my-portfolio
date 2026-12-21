@@ -110,7 +110,7 @@ p {
 .hero img {
     width: 270px;
     height: 270px;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 20px;
     border: 3px solid var(--purple);
 }
