@@ -36,28 +36,38 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid var(--border);
+   
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
-.logo {
-    color: var(--purple);
-    font-size: 23px;
-    font-weight: bold;
+.nav-links a {
+    font-size: 14px;
+    color: var(--light);
+    white-space: nowrap;
+    transition: 0.3s;
 }
+nav {
+    display: flex;
+    gap: 22px;
 
+    color: var(--light);
+ section {
+    padding: 75px 10%;
+    scroll-margin-top: 100px;
+nav {
+    display: flex;
+    align-items: center;
 nav {
     display: flex;
     gap: 22px;
     flex-wrap: wrap;
-}
-
-nav a {
-    font-size: 14px;
-    color: var(--light);
-    transition: 0.3s;
-}
-
-nav a:hover {
+}}}nav a:hover {
     color: var(--purple);
 }
 
@@ -225,6 +235,10 @@ p {
     padding: 12px;
 }
 
+.certificate-slide h3 {
+    margin-left: 25px;
+}
+
 .certificate-controls {
     display: flex;
     align-items: center;
@@ -232,17 +246,12 @@ p {
     gap: 25px;
     margin-top: 20px;
 }
-
-.certificate-controls button {
-    background: var(--purple);
-    border: none;
-    color: #171020;
     padding: 10px 22px;
     border-radius: 20px;
     cursor: pointer;
     font-weight: bold;
 }
-
+}
 .certificate-controls button:hover {
     opacity: 0.8;
 }
